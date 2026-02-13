@@ -1,0 +1,15 @@
+---
+- name: Install basic tools
+  hosts: all
+  become: true
+
+  tasks:
+    - name: Ensure vim is installed
+      package:
+        name: vim
+        state: present
+
+    - name: Ensure htop is installed
+      package:
+        name: htop
+        state: present

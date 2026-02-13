@@ -1,0 +1,7 @@
+---
+- name: Golden Baseline Build for New Linux Servers
+  hosts: ubuntu
+  become: true
+
+  roles:
+    - baseline_common

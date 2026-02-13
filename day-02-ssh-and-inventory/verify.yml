@@ -1,0 +1,8 @@
+---
+- name: Verify connectivity and privilege
+  hosts: ubuntu
+  become: true
+
+  tasks:
+    - name: Check identity
+      command: whoami
